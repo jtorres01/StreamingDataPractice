@@ -1,0 +1,8 @@
+Setup Docker:
+
+docker compose pull
+
+docker run apcahe/kafka
+
+docker compose up
+

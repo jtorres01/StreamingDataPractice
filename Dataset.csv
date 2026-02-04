@@ -1,0 +1,3 @@
+OrderID,OrderDate,UnitCost,Price,OrderQty,CostOfSales,Sales,Profit,Channel,PromotionName,ProductName,Manufacturer,ProductSubCategory,ProductCategory,Region,City,Country
+7077,3/18/2013,76.0949677462088,304,9,684.854709715879,2714.72,2029.86529028412,Store,European Spring Promotion,Contoso SLR Camera M143 Grey,"Contoso, Ltd",Digital SLR Cameras,Cameras and camcorders ,Europe,Moscow,Russia
+117,2/23/2012,7.49175279754927,12.99,4,29.9670111901971,50.1414,20.1743888098029,Store,European Spring Promotion,Contoso 512MB MP3 Player E51 Blue,"Contoso, Ltd",MP4&MP3,Audio,Europe,Moscow,Russia
